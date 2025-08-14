@@ -1,6 +1,7 @@
 # shadcn/ui monorepo template
 
-This template is for creating a monorepo with shadcn/ui.
+This template is for creating a monorepo with shadcn/ui using bun.
+(ported from https://github.com/shadcn-ui/ui/tree/main/templates/monorepo-next)
 
 ## Usage
 
